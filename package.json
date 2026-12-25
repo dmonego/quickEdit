@@ -1,0 +1,23 @@
+{
+  "name": "quickedit",
+  "version": "0.0.0",
+  "description": "React based image editing component",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm test"
+  },
+  "keywords": [
+    "react",
+    "web",
+    "image",
+    "editing"
+  ],
+  "author": "dmonego@gmail.com",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4"
+  }
+}
