@@ -1,6 +1,6 @@
 import heroImg from './assets/hero.png'
 import './App.css'
-import {Editor} from '../../..'
+import {Editor} from '../..'
 
 function App() {
 
